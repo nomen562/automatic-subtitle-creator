@@ -6,12 +6,6 @@
 
 Our goal is to grow the adoption of open source AI in products. We believe that the AI revolution should be in the hands of the people, not just large corporations. By making AI accessible and understandable, we hope to empower individuals to create their own AI-powered solutions. We aim to expand on this demonstration and to build other products using open source AI.
 
-## Demo Video
-
-[![Demo Video](https://vimeo.com/890829724?share=copy)]
-
-This project is a demonstration of how open source AI can be integrated into products, empowering individuals to harness the power of the AI revolution.
-
 ## Key Features
 
 - **Model Execution with Web Workers**: We use transformer.js to run a model inside a web worker. This ensures that the main thread is not blocked, providing a smooth user experience even when the model is processing data.
@@ -41,7 +35,3 @@ bun dev
 
 ```
 
-## Authors:
-
-- Toby Solutions: [GitHub Profile](https://github.com/tobySolutions)
-- Gui Bibeau: [GitHub Profile](https://github.com/GuiBibeau)
